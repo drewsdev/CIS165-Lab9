@@ -61,7 +61,7 @@ Trace one series through the loop, showing when the extrema are initialized and 
 | Read | Loop body runs? | What happens | smallest | largest | hasData |
 | --- | --- | --- | --- | --- | --- |
 | 8 | Yes | !hasdata is true, so both are **initialized** to 8 | 8 | 8 | true |
-| 3 | Yes | 3 \< 8, so smallest is **updated**. -7 > 4 is false. | 3 | 8 | true |
+| 3 | Yes | 3 \< 8, so smallest is **updated**. 3 > 8 is false. | 3 | 8 | true |
 | 12 | Yes | 12 \< 3 is false. 12 > 8, so largest is **updated**. | 3 | 12 | true |
 | \-99 | No | The loop condition fails and the loop exits. | 3 | 12 | true |
 
