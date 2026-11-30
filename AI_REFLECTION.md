@@ -1,0 +1,3 @@
+I didn't use AI for the specific lab, and mainly used to it to learn more about loops. Using Perplexity AI, I was able to learn more about loops and mainly get a jist of the differences between the while and for loops. A while loop maiinly repeats itself as long as the condition true, and a for loop generally uses a counter system to loop the segment for a certain amount of time.
+
+One thing I think I did well was implemeting !hasData to separate a no input series from something like a zero series (0, -99). Having the program properly output that no data values were entered instead of using 0 or another value as a stand in helps keep the data correct.
